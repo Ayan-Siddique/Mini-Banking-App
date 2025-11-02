@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Banking App - Sign Up</title>
+    <link rel="stylesheet" href="signup.css">
+  </head>
+  <body>
+    <div class="signup-container">
+      <!-- Left Side -->
+      <div class="signup-left">
+        <img src="../img/logo.png" alt="bank" id="logo">
+        <h2>Join Us!</h2>
+        <p>Create an account to start your secure banking journey with us.</p>
+      </div>
+
+      <!-- Right Side -->
+      <div class="signup-right">
+        <h2>Sign Up</h2>
+        <form id="sign-form">
+          <div class="input-group">
+            <label>Full Name</label>
+            <input type="text" placeholder="Enter your name" required id="inp-name"/>
+          </div>
+          <div class="input-group">
+            <label>Email</label>
+            <input type="email" placeholder="Enter your email" required id="inp-email"/>
+          </div>
+          <div class="input-group">
+            <label>Phone Number</label>
+            <input type="tel" placeholder="Enter your phone" required id="inp-phone"/>
+          </div>
+          <div class="input-group">
+            <label>Password</label>
+            <input type="password" placeholder="Create a password" required id="inp-pass"/>
+          </div>
+          <div class="input-group">
+            <label>Confirm Password</label>
+            <input type="password" placeholder="Re-enter password" required id="inp-cfpass"/>
+          </div>
+          <button type="submit" class="btn">Sign Up</button>
+        </form>
+
+        <div class="link">Already have an account? <a href="../index.html">Login</a></div>
+
+        
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
